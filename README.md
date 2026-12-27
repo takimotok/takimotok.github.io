@@ -124,6 +124,7 @@ For local dev. env., we can run the commands below from a terminal:
 | `yarn run astro ...`       | Run CLI commands like `astro add`, `astro check`         |
 | `yarn run astro -- --help` | Get help using the Astro CLI                             |
 | `yarn run build:pdf`       | Render the Japanese resume to `.pdf` by `md-to-pdf`      |
+| `yarn run build:pdf:en`    | Render the English resume to `.pdf` (see below)          |
 
 Example:
 
@@ -132,6 +133,8 @@ docker compose exec app yarn build:pdf
 ```
 
 The generated PDF is output next to the source file, at `./src/content/resumes/ja/index.pdf` (ignored by Git).
+
+`build:pdf:en` outputs `./src/content/resumes/Kengo_Takimoto_Resume.pdf`. If `RESUME_EMAIL` is set in `.env`, the address is added to the PDF only, not to the published site.
 
 ## 🚢 Deployment
 
