@@ -61,3 +61,17 @@ hr {
 .markdown-body.date {
   text-align: right;
 }
+
+/* Job headings: title on the left, period on the right */
+h3:has(.period) {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.period {
+  white-space: nowrap;
+  font-size: 0.85em;
+  font-weight: normal;
+}
