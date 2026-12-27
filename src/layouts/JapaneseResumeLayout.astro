@@ -10,7 +10,7 @@ const { content } = Astro.props
 const { name, shortBio } = content
 ---
 
-<Layout title={`${name}の履歴書`} description={shortBio}>
+<Layout title={`${name}の職務経歴書`} description={shortBio}>
   <div
     class="text-md prose max-w-none text-gray-500 dark:prose-invert prose-headings:text-gray-600 prose-h3:text-lg sm:prose-h3:text-xl"
   >
@@ -19,7 +19,7 @@ const { name, shortBio } = content
 </Layout>
 
 <style>
-  .markdown-body.date {
+  :global(.markdown-body.date) {
     text-align: right;
   }
 </style>

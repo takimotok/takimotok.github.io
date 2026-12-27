@@ -6,6 +6,7 @@ export interface Author {
   company: string
   shortBio: string
   github?: string
+  linkedin?: string
   twitter?: string
   blog?: string
 }

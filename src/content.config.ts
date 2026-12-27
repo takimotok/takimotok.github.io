@@ -11,6 +11,7 @@ const authors = defineCollection({
     company: z.string().optional(),
     twitter: z.string().url().optional(),
     github: z.string().url().optional(),
+    linkedin: z.string().url().optional(),
     blog: z.string().url().optional(),
     layout: z.string().url().optional(),
   }),

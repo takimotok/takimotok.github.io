@@ -23,3 +23,19 @@ const { name, shortBio } = Astro.props.content
     </div>
   </div>
 </Layout>
+
+<style>
+  /* Job headings: title on the left, period on the right */
+  :global(h3:has(.period)) {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+  }
+
+  :global(.period) {
+    white-space: nowrap;
+    font-size: 0.85em;
+    font-weight: normal;
+  }
+</style>

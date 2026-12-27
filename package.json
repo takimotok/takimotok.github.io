@@ -8,6 +8,7 @@
     "check": "biome check ./src",
     "build": "astro check && yarn check && astro build",
     "build:pdf": "md2pdf ./src/content/resumes/ja/index.mdx --config-file ./src/config/md-to-pdf/index.json",
+    "build:pdf:en": "node --env-file-if-exists=.env ./scripts/build-pdf-en.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
